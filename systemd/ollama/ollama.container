@@ -1,0 +1,14 @@
+[Unit]
+Description=Ollama OpenAI-compatible server
+
+[Container]
+Pod=ollama.pod
+ContainerName=ollama
+Image=docker.io/ollama/ollama:latest
+AutoUpdate=registry
+AddDevice=nvidia.com/gpu=all
+Volume=ollama.volume:/root/.ollama:Z
+
+[Service]
+Restart=always
+TimeoutStartSec=900

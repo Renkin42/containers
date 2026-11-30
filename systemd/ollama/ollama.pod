@@ -1,0 +1,7 @@
+[Pod]
+PodName=ollama
+Network=proxy.network
+PublishPort=11434:11434
+
+[Install]
+WantedBy=podman-start.target
