@@ -1,0 +1,18 @@
+[Unit]
+Description=ESPHome Device Builder and Management UI
+
+[Container]
+Pod=homeassistant.pod
+ContainerName=esphome
+Image=ghcr.io/esphome/esphome:2026.11
+AutoUpdate=true
+Timezone=America/Los_Angeles
+
+Environment=ESPHOME_USERNAME=admin
+Secret=esphome-password,type=env,target=ESPHOME_PASSWORD
+
+Volume=/var/www/esphome:/config:z
+
+[Service]
+Restart=always
+TimeoutStartSec=900
