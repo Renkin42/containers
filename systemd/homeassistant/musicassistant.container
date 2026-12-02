@@ -1,0 +1,16 @@
+[Unit]
+Description=Music Assistant Media Source Manager
+
+[Container]
+Pod=homeassistant.pod
+ContainerName=musicassistant
+Image=ghcr.io/music-assistant/server:latest
+AutoUpdate=registry
+
+Volume=musicassistant.volume:/data:Z
+
+Environment=LOG_LEVEL=info
+
+[Service]
+Restart=always
+TimeoutStartSec=900

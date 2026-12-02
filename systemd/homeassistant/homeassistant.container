@@ -1,6 +1,6 @@
 [Unit]
 Description=Home Assistant home automation server
-After=mosquitto.service zwavejs.service
+After=zwavejs.service
 
 [Container]
 Pod=homeassistant.pod
