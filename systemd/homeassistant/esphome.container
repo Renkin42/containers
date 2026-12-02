@@ -5,7 +5,7 @@ Description=ESPHome Device Builder and Management UI
 Pod=homeassistant.pod
 ContainerName=esphome
 Image=ghcr.io/esphome/esphome:2026.11
-AutoUpdate=true
+AutoUpdate=registry
 Timezone=America/Los_Angeles
 
 Environment=ESPHOME_USERNAME=admin
