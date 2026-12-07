@@ -1,0 +1,8 @@
+use_default_settings: true
+
+server:
+  base_url: https://search.home.renkin42.dev
+  image_proxy: true
+
+valkey:
+  url: valkey://localhost:6379/0

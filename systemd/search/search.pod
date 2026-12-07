@@ -1,0 +1,10 @@
+[Pod]
+PodName=search
+
+Label="traefik.enable=true"
+Label="traefik.http.routers.search.rules=Host(`search.home.renkin42.dev`)"
+Label="traefik.http.routers.search.services=search"
+Label="traefik.http.services.search.loadbalancer.server.port=8080"
+
+[Install]
+WantedBy=podman-start.target

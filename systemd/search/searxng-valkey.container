@@ -1,0 +1,15 @@
+[Unit]
+Description=Valkey Cachingfor SearXNG
+
+[Container]
+Pod=search.pod
+ContainerName=searxng-valkey
+Image=docker.io/valkey/valkey:9-alpine
+AutoUpdate=registry
+Exec=valkey-server --save 300 1 --save 60 1000 --loglevel warning
+
+Volume=searxng-valkey.volume:/data/
+
+[Service]
+Restart=always
+TimeoutStartSec=900
