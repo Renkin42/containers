@@ -1,0 +1,24 @@
+[Unit]
+Description=Strata AI Inference Engine
+
+[Container]
+Pod=hermes.pod
+ContainerName=strata
+Image=ghcr.io/niko1221/strata:latest-cuda13
+AutoUpdate=registry
+AddDevice=nvidia.com/gpu=all
+
+Volume=/var/strata:/data:Z
+
+Environment=FAMILY=qwen4-35b-a3b
+Environment=MODEL=UD-IQ4_XS
+
+Secret=strata-key,type=env,target=API_KEY
+
+Ulimit=memlock=-1:-1
+ShmSize=2g
+StopTimeout=120
+
+[Service]
+Restart=always
+TimeoutStartSec=900
