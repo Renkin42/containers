@@ -11,9 +11,11 @@ AddDevice=nvidia.com/gpu=all
 Volume=/var/strata:/data:Z
 
 Environment=FAMILY=qwen4-35b-a3b
-Environment=MODEL=UD-IQ4_XS
+Environment=MODEL=UD-IQ3_XXS
+Environment=API_KEY_FILE=/run/secrets/strata-key
+Environment=STRATA_SET="vram-reserve-mib=1280"
 
-Secret=strata-key,type=env,target=API_KEY
+Secret=strata-key
 
 Ulimit=memlock=-1:-1
 ShmSize=2g

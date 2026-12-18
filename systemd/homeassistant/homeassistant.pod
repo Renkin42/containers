@@ -1,7 +1,7 @@
 [Pod]
 PodName=homeassistant
 Network=proxy.network
-Network=host-vlan.network:ip=172.21.85.6
+Network=host-vlan.network:ip=10.10.10.6
 HostName=hass
 
 Label="traefik.enable=true"
