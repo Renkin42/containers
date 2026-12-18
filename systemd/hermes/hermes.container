@@ -1,0 +1,15 @@
+[Unit]
+Description=Hermes Gateway Server
+After=strata.container
+
+[Container]
+Pod=hermes.pod
+ContainerName=hermes
+Image=docker.io/nousresearch/hermes-agent:latest
+AutoUpdate=registry
+
+Volume=hermes.volume:/opt/data:Z
+
+[Service]
+Restart=always
+TimeoutStartSec=900
