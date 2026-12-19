@@ -6,3 +6,8 @@ server:
 
 valkey:
   url: valkey://localhost:6379/0
+
+search:
+  formats:
+    - html
+    - json

@@ -12,6 +12,7 @@ Volume=hermes.volume:/opt/data:Z
 
 Environment=OPENAI_BASE_URL=http://localhost:8080/v1
 Secret=strata-key,type=env,target=OPENAI_API_KEY
+Environment=SEARXNG_URL=http://search:8080
 
 [Service]
 Restart=always
