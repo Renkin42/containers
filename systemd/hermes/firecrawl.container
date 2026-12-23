@@ -12,6 +12,7 @@ ContainerName=firecrawl
 Image=ghcr.io/firecrawl/firecrawl:latest
 AutoUpdate=registry
 Ulimit=nofile=65535:65535
+Exec=node dist/src/harness.js --start-docker
 
 Environment=REDIS_URL=redis://localhost:6379
 Environment=REDIS_RATE_LIMIT_URL=redis://localhost:6379

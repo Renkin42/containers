@@ -1,0 +1,14 @@
+[Unit]
+Description=Playwright Service for Firecrawl
+
+[Container]
+Pod=hermes.pod
+ContainerName=playwright-firecrawl
+Image=ghcr.io/firecrawl/playwright-service:latest
+AutoUpdate=registry
+Environment=PORT=3000
+Tmpfs=/tmp/.cache:noexec,nosuid,size=1g
+
+[Service]
+Restart=always
+TimeoutStartSec=900
