@@ -6,6 +6,9 @@ Label="traefik.enable=true"
 Label="traefik.http.routers.search.rule=Host(`search.home.renkin42.dev`)"
 Label="traefik.http.routers.search.service=search"
 Label="traefik.http.services.search.loadbalancer.server.port=8080"
+Label="traefik.http.routers.kiwix.rule=Host(`kiwix.home.renkin42.dev`)"
+Label="traefik.http.routers.kiwix.service=kiwix"
+Label="traefik.http.services.kiwix.loadbalancer.server.port=8081"
 
 [Install]
 WantedBy=podman-start.target

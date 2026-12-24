@@ -1,0 +1,14 @@
+[Unit]
+Description=Kiwix offline article server
+
+[Container]
+Pod=search.pod
+ContainerName=kiwix
+Image=ghcr.io/kiwix/kiwix-tools:latest
+AutoUpdate=registry
+Exec=kiwix-serve --port 8081 /zims/*.zim
+Volume=/var/www/zims:/zims:ro,z
+
+[Service]
+Restart=always
+TimeoutStartSec=900
