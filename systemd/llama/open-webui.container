@@ -1,0 +1,20 @@
+[Unit]
+Description=Open WebUI Container
+
+[Container]
+Pod=llama.pod
+ContainerName=open-webui
+Image=ghcr.io/open-webui/open-webui:slim
+AutoUpdate=registry
+
+Environment=PORT=8081
+Environment=WEBUI_URL=https://agent.home.renkin42.dev
+Environment=OPENAI_API_BASE_URL=http://localhost:8080/v1
+Secret=webui-key,type=env,target=WEBUI_SECRET_KEY
+Secret=strata-key,type=env,target=OPENAI_API_KEY
+
+Volume=open-webui.volume:/app/backend/data:Z
+
+[Service]
+Restart=always
+TimeoutStartSec=900
