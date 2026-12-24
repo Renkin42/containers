@@ -3,7 +3,7 @@ PodName=llama
 Network=proxy.network
 
 Label="traefik.enable=true"
-Label="traefik.http.routers.openwebui.rules=Host(`agent.home.renkin42.dev`)"
+Label="traefik.http.routers.openwebui.rule=Host(`agent.home.renkin42.dev`)"
 Label="traefik.http.services.openwebui.loadbalancer.server.port=8081"
 
 [Install]
