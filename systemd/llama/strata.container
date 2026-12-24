@@ -2,7 +2,7 @@
 Description=Strata AI Inference Engine
 
 [Container]
-Pod=hermes.pod
+Pod=llama.pod
 ContainerName=strata
 Image=ghcr.io/niko1221/strata:latest-cuda13
 AutoUpdate=registry

@@ -1,5 +1,5 @@
 [Pod]
-PodName=hermes
+PodName=llama
 Network=proxy.network
 
 [Install]
