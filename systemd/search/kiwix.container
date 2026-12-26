@@ -6,8 +6,8 @@ Pod=search.pod
 ContainerName=kiwix
 Image=ghcr.io/kiwix/kiwix-tools:latest
 AutoUpdate=registry
-Exec=kiwix-serve --port 8081 /zims/*.zim
-Volume=/var/www/zims:/zims:ro,z
+Exec=/bin/sh -c 'kiwix-serve --port 8081 /data/*.zim'
+Volume=/var/www/zims:/data:ro,z
 
 [Service]
 Restart=always
