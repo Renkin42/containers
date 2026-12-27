@@ -1,0 +1,9 @@
+[Unit]
+Description=Torrent and VPN Pod
+
+[Pod]
+PodName=torrent
+PublishPort=8080:8080
+
+[Install]
+WantedBy=podman-start.target

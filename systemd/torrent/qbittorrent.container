@@ -1,0 +1,12 @@
+[Unit]
+Description=qBitTorrent Client
+After=pia-wg.container
+
+[Container]
+Pod=torrent.pod
+ContainerName=qbittorrent
+Image=lscr.io/linuxserver/qbittorrent:latest
+AutoUpdate=registry
+
+Volume=qbittorrent.volume:/config:Z
+Volume=/var/www/zims:/downloads/zims:z
