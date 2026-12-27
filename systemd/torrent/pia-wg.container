@@ -16,6 +16,7 @@ Volume=pia-wg-shared.volume:/pia-shared:Z
 Environment=LOC=us_california
 Environment=PORT_FORWARDING=1
 Environment=PORT_PERSIST=1
+Environment=LOCAL_NETWORK=10.10.10.0/24
 
 Secret=pia-user,type=env,target=USER
 Secret=pia-pass,type=env,target=PASS

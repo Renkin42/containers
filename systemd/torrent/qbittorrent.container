@@ -10,3 +10,9 @@ AutoUpdate=registry
 
 Volume=qbittorrent.volume:/config:Z
 Volume=/var/www/zims:/downloads/zims:z
+
+Environment=WEBUI_PORT=8090
+
+[Service]
+Restart=always
+TimeoutStartSec=900
