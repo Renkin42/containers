@@ -1,0 +1,24 @@
+[Unit]
+Description=Gluetun VPN Container
+
+[Container]
+Pod=torrent.pod
+ContainerName=gluetun
+Image=docker.io/qmcgaw/gluetun:latest
+AutoUpdate=registry
+AddDevice=/dev/net/tun:/dev/net/tun
+AddCapability=NET_ADMIN
+AddCapability=NET_RAW
+
+Volume=gluetun.volume:/gluetun:Z
+
+Environment=VPN_SERVICE_PROVIDER=private internet access
+Environment=PORT_FORWARD_ONLY=true
+Environment=VPN_PORT_FORWARDING=on
+
+Secret=pia-user,type=env,target=OPENVPN_USER
+Secret=pia-pass,type=env,target=OPENVPN_PASSWORD
+
+[Service]
+Restart=always
+TimeoutStartSec=900
