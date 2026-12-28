@@ -9,6 +9,7 @@ Image=lscr.io/linuxserver/qbittorrent:latest
 AutoUpdate=registry
 
 Volume=qbittorrent.volume:/config:Z
+Volume=qbittorrent-incomplete.volume:/downloads/incomplete:Z
 Volume=/var/www/zims:/downloads/zims:z
 
 Environment=WEBUI_PORT=8090

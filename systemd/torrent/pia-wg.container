@@ -7,13 +7,15 @@ ContainerName=pia-wg
 Image=docker.io/thrnz/docker-wireguard-pia:latest
 AutoUpdate=registry
 AddCapability=NET_ADMIN
+AddCapability=NET_RAW
+AddDevice=/dev/net/tun
 Sysctl=net.ipv4.conf.all.src_valid_mark=1
 Sysctl=net.ipv6.conf.all.disable_ipv6=1
 
 Volume=pia-wg.volume:/pia:Z
 Volume=pia-wg-shared.volume:/pia-shared:Z
 
-Environment=LOC=us_california
+Environment=LOC=ca_vancouver
 Environment=PORT_FORWARDING=1
 Environment=PORT_PERSIST=1
 Environment=LOCAL_NETWORK=10.10.10.0/24
