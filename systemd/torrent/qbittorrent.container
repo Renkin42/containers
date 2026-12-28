@@ -8,11 +8,13 @@ ContainerName=qbittorrent
 Image=lscr.io/linuxserver/qbittorrent:latest
 AutoUpdate=registry
 
-Volume=qbittorrent.volume:/config:Z
-Volume=qbittorrent-incomplete.volume:/downloads/incomplete:Z
+Volume=qbittorrent.volume:/config:Z,U
+Volume=qbittorrent-incomplete.volume:/downloads/incomplete:Z,U
 Volume=/var/www/zims:/downloads/zims:z
 
 Environment=WEBUI_PORT=8090
+Environment=PUID=1000
+Environment=PGID=1000
 
 [Service]
 Restart=always
