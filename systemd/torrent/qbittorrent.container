@@ -13,8 +13,8 @@ Volume=qbittorrent-incomplete.volume:/downloads/incomplete:Z,U
 Volume=/var/www/zims:/downloads/zims:z
 
 Environment=WEBUI_PORT=8090
-Environment=PUID=1000
-Environment=PGID=1000
+Environment=PUID=0
+Environment=PGID=0
 
 [Service]
 Restart=always
