@@ -7,7 +7,7 @@ PublishPort=8090:8090
 Network=proxy.network
 
 Label="traefik.enable=true"
-Label="traefik.http.routers.torrent.rules=Host(`dl.home.renkin42.dev`)"
+Label="traefik.http.routers.torrent.rule=Host(`dl.home.renkin42.dev`)"
 Label="traefik.http.services.torrent.loadbalancer.server.port=8090"
 
 [Install]
