@@ -1,6 +1,7 @@
 [Pod]
 PodName=search
 Network=proxy.network
+AddHost=kiwix.home.renkin42.dev:172.23.0.10
 
 Label="traefik.enable=true"
 Label="traefik.http.routers.search.rule=Host(`search.home.renkin42.dev`)"

@@ -11,3 +11,91 @@ search:
   formats:
     - html
     - json
+
+engines:
+  - name: kiwix
+    engine: xpath
+    shortcut: kw
+    categories: [general]
+    paging: true
+    first_page_num: 0
+    search_url: "https://kiwix.home.renkin42.dev/search?\
+      books.name=wikipedia_en_all_maxi&\
+      books.name=wiktionary_en_all_nopic&\
+      books.name=gutenberg_en_all&\
+      books.name=wikiversity_en_all_maxi&\
+      books.name=wikibooks_en_all_maxi&\
+      books.name=wikisource_en_all_maxi&\
+      books.name=ifixit_en_all&\
+      books.name=bulbapedia.bulbagarden.net_en_all_maxi&\
+      books.name=minecraft.wiki_en_all_full&\
+      books.name=scp-wiki_en_all&\
+      books.name=stackoverflow.com_en_all&\
+      books.name=askubuntu.com_en_all&\
+      books.name=unix.stackexchange.com_en_all&\
+      books.name=serverfault.com_en_all&\
+      books.name=electronics.stackexchange.com_en_all&\
+      books.name=ready.gov_en_all&\
+      books.name=archlinux_en_all_maxi&\
+      books.name=gentoo_en_all_maxi&\
+      books.name=www.mankier.com_en_all&\
+      books.name=wikivoyage_en_all_maxi&\
+      books.name=devdocs_en_lua&\
+      books.name=devdocs_en_npm&\
+      books.name=devdocs_en_php&\
+      books.name=devdocs_en_react&\
+      books.name=devdocs_en_sass&\
+      books.name=devdocs_en_cmake&\
+      books.name=devdocs_en_gcc&\
+      books.name=devdocs_en_postgresql&\
+      books.name=devdocs_en_python&\
+      books.name=devdocs_en_powershell&\
+      books.name=devdocs_en_ansible&\
+      books.name=devdocs_en_apache-http-server&\
+      books.name=devdocs_en_bash&\
+      books.name=devdocs_en_bootstrap&\
+      books.name=devdocs_en_c&\
+      books.name=devdocs_en_cpp&\
+      books.name=devdocs_en_fastapi&/
+      books.name=devdocs_en_fish&\
+      books.name=devdocs_en_godot&\
+      books.name=devdocs_en_homebrew&\
+      books.name=devdocs_en_jinja&\
+      books.name=devdocs_en_jq&\
+      books.name=devdocs_en_kubectl&\
+      books.name=devdocs_en_less&\
+      books.name=devdocs_en_mariadb&\
+      books.name=devdocs_en_markdown&\
+      books.name=devdocs_en_nginx&\
+      books.name=devdocs_en_redis&\
+      books.name=devdocs_en_terraform&\
+      books.name=devdocs_en_typescript&\
+      books.name=devdocs_en_wordpress&\
+      books.name=devdocs_en_zsh&\
+      books.name=devdocs_en_git&\
+      books.name=devdocs_en_go&\
+      books.name=devdocs_en_gtk&\
+      books.name=devdocs_en_kubernetes&\
+      books.name=devdocs_en_css&\
+      books.name=devdocs_en_docker&\
+      books.name=devdocs_en_flask&\
+      books.name=devdocs_en_gnu-make&\
+      books.name=devdocs_en_haproxy&\
+      books.name=devdocs_en_html&\
+      books.name=devdocs_en_http&\
+      books.name=devdocs_en_javascript&\
+      books.name=devdocs_en_jquery&\
+      books.name=devdocs_en_nix&\
+      books.name=devdocs_en_qt&\
+      books.name=devdocs_en_ruby&\
+      books.name=devdocs_en_rust&\
+      books.name=devdocs_en_sqlite&\
+      books.name=devdocs_en_openjdk&\
+      books.name=devdocs_en_node&\
+      pattern={query}&userlang=en&pageLength=20&start={pageno}"
+    url_xpath: //div[@class="results"]/ul/li/a/@href
+    title_xpath: //div[@class="results"]/ul/li/a
+    content_xpath: //div[@class="results"]/ul/li/cite
+    soft_max_redirects: 2
+    timeout: 5.0
+
