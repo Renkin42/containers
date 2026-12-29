@@ -1,6 +1,5 @@
 [Unit]
 Description=qBitTorrent Client
-After=pia-wg.container
 
 [Container]
 Pod=torrent.pod

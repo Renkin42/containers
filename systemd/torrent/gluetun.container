@@ -1,5 +1,6 @@
 [Unit]
 Description=Gluetun VPN Container
+After=qbittorrent.container
 
 [Container]
 Pod=torrent.pod
