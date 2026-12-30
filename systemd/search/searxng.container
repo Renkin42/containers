@@ -14,7 +14,7 @@ Volume=searxng.volume:/var/cache/searxng:Z
 
 Environment=LLM_PROVIDER=openai
 Environment=LLM_URL=http://llama:8080/v1/chat/completions
-Environment=LLM_MAX_TOKENS=1000
+Environment=LLM_MAX_TOKENS=2000
 
 Secret=searxng-key,type=env,target=SEARXNG_SECRET
 Secret=strata-key,type=env,target=LLM_KEY
