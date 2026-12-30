@@ -9,11 +9,12 @@ Image=docker.io/searxng/searxng:latest
 AutoUpdate=registry
 
 Volume=%E/containers/configs/searxng.yml:/etc/searxng/settings.yml:ro,Z
-Volume=%E/containers/configs/searxng-plugins:/usr/local/searx/plugins:ro,Z
+Volume=%E/containers/configs/searxng-plugins/ai_answers.py:/usr/local/searxng/searx/plugins/ai_answers.py:ro,Z
 Volume=searxng.volume:/var/cache/searxng:Z
 
 Environment=LLM_PROVIDER=openai
-Environment=LLM_URL=http://llama:8080/v1
+Environment=LLM_URL=http://llama:8080/v1/chat/completions
+Environment=LLM_MAX_TOKENS=1000
 
 Secret=searxng-key,type=env,target=SEARXNG_SECRET
 Secret=strata-key,type=env,target=LLM_KEY
