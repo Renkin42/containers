@@ -29,5 +29,11 @@ engines:
     weight: 2
 
 plugins:
-  searx.plugins.ai_answers.SXNGPlugin:  
+  ai_overview.plugin.SXNGPlugin:
     active: true
+
+outgoing:
+  networks:
+    ai_overview:
+      enable_http: true
+      retries: 0
