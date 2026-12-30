@@ -13,7 +13,7 @@ Volume=%E/containers/modules/ai-overview-searxng/src/ai_overview:/usr/local/sear
 Volume=searxng.volume:/var/cache/searxng:Z
 
 Environment=AI_OVERVIEW_BACKEND=local
-Environment=AI_OVERVIEW_MODEL=qwen4-35b-a3b-ud-iq3_xxs
+Environment=AI_OVERVIEW_MODEL=present
 Environment=AI_OVERVIEW_ENDPOINT=http://llama:8080/v1/chat/completions
 
 Secret=searxng-key,type=env,target=SEARXNG_SECRET
