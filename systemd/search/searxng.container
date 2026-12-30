@@ -8,10 +8,15 @@ ContainerName=searxng
 Image=docker.io/searxng/searxng:latest
 AutoUpdate=registry
 
-Volume=/etc/containers/configs/searxng.yml:/etc/searxng/settings.yml:ro,z
+Volume=%E/containers/configs/searxng.yml:/etc/searxng/settings.yml:ro,Z
+Volume=%E/containers/configs/searxng-plugins:/usr/local/searx/plugins:ro,Z
 Volume=searxng.volume:/var/cache/searxng:Z
 
+Environment=LLM_PROVIDER=openai
+Environment=LLM_URL=http://llama:8080/v1
+
 Secret=searxng-key,type=env,target=SEARXNG_SECRET
+Secret=strata-key,type=env,target=LLM_KEY
 
 [Service]
 Restart=always

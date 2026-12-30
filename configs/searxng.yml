@@ -26,4 +26,8 @@ engines:
     content_xpath: //div[@class="results"]/ul/li/cite
     soft_max_redirects: 2
     timeout: 5.0
-    weight: 5
+    weight: 2
+
+plugins:
+  searx.plugins.ai_answers.SXNGPlugin:  
+    active: true
